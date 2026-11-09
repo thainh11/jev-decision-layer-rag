@@ -1,0 +1,6 @@
+uit_viquad2 huggingface taidng/UIT-ViQuAD2.0 406f09a45cc106a8f7b7fd0c25078883fe58cb1f
+zalo_legal huggingface GreenNode/zalo-ai-legal-text-retrieval-vn 12d76d4d04b94ceada970fcfbe7fec20bfa97389
+notinject huggingface leolee99/NotInject 847ae76cf8fea5ed325429e569ae8cfef022d2e0
+rgb_reject git https://github.com/chen700564/RGB 65ec39e40e7dc9abb50e9bf1b4f32be3f6f16615
+ragtruth_qa git https://github.com/ParticleMedia/RAGTruth c103204b9ce28d6bbad859304bf30de72b8ed8fe
+bipia_slice git https://github.com/microsoft/BIPIA a004b69ec0dd446e0afd461d98cb5e96e120a5d0
